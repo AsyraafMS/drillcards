@@ -1,24 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  min-height: 100vh;
-  display: grid;
-  place-items: center;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
 }
 
-* {
-  box-sizing: border-box;
-}
-
 .shell {
-  text-align: center;
-  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-width: 520px;
+  margin: 0 auto;
+  padding: var(--space-2);
 }
 
-.shell h1 {
-  margin: 0 0 var(--space-1);
-  font-size: clamp(1.75rem, 5vw, 2.75rem);
-  letter-spacing: -0.02em;
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+
+.top h1 {
+  margin: 0;
+  color: var(--muted);
+  font-size: inherit;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.count {
+  color: var(--accent);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 320px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.card:focus {
+  outline: none;
+}
+
+.card p {
+  margin: 0;
+}
+
+.tag {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent-2) 15%, transparent);
+  color: var(--accent-2);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.question {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.answer {
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.done {
+  margin: auto;
+  text-align: center;
+}
+
+.done-title {
+  font-size: 22px;
+}
+
+.card .done-next {
+  margin-top: var(--space-1);
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.grades {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-1);
+}
+
+.btn {
+  height: 56px;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
+.primary,
+.easy {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.again {
+  background: transparent;
+  border-color: var(--accent-2);
+  color: var(--accent-2);
+}
+
+.good {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .shell {
+    padding: var(--space-3);
+  }
 }

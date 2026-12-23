@@ -1,8 +1,14 @@
 # drillcards
 
-Spaced-repetition interview drill decks for SWE and AI-LLM roles, offline and importable.
+Spaced-repetition interview drill cards for SWE and AI-LLM roles, offline.
 
-Status: **scaffold** (0.0.1). The v0.1 feature lands via pull request.
+Status: **0.1.0**. One built-in deck of 24 cards. Deck import is not built yet.
+
+## Use it
+
+Read the question, press Space or "Show answer", then grade yourself: `1` Again, `2`
+Good, `3` Easy. SM-2 picks the day each card comes back. Progress stays in this browser
+under the `localStorage` key `drillcards.v1`; delete that key to start over.
 
 ## Run it
 
@@ -23,5 +29,7 @@ npm run verify     # typecheck, lint, build, test
 
 ## Changelog
 
+- 0.1.0: first drill. Flip and grade 24 built-in cards by button or keyboard, SM-2
+  scheduling, progress saved in `localStorage`.
 - 0.0.1: repository scaffold (Vite, React 19, TypeScript, Vitest, ESLint, `verify`
   gate, offline and palette guardrail tests).
